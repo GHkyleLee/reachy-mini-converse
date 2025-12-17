@@ -1,0 +1,39 @@
+# Core
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Web UI
+gradio>=4.0.0
+
+# OpenAI
+openai>=1.0.0
+
+# ElevenLabs
+elevenlabs>=1.0.0
+
+# Face Recognition
+# NOTE: For Python 3.14+, face-recognition (dlib) and deepface (tensorflow) are not available
+# Use Python 3.11/3.12 for full face recognition support, or use the mock/GPT Vision fallback
+# face-recognition>=1.3.0  # Requires Python <3.13
+# deepface>=0.0.89  # Requires tensorflow (not available for Python 3.14)
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Database
+sqlalchemy>=2.0.0
+asyncpg>=0.29.0
+pgvector>=0.2.0
+alembic>=1.12.0
+
+# Audio
+sounddevice>=0.4.6
+soundfile>=0.12.0
+
+# Async
+aiohttp>=3.9.0
+aiofiles>=23.0.0
+
+# Utils
+httpx>=0.25.0
